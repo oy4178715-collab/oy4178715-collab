@@ -1,4 +1,4 @@
-# Hi there, I'm d!y! 👋
+# Hi there 👋
 ### Cybersecurity Enthusiast | Python Developer
 
 ---
